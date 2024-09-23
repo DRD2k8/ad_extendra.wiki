@@ -1,0 +1,7 @@
+This will show the status of the mod's versions.
+
+| Version         | Status            |
+| --------------- | ----------------- |
+| 1.20.1-1.15.5   | Continued support |
+| 1.20.1-1.15.18+ | Coming soon       |
+| 1.20.4          | Research stage    |
